@@ -1,4 +1,4 @@
-# SOC Essentials — Threat Hunting, Detection Engineering & Incident Response
+# SOC Basic Essentials — Threat Hunting, Detection Engineering & Incident Response
 
 A comprehensive cybersecurity knowledge repository focused on enterprise Security Operations (SOC), Threat Hunting, Detection Engineering, Digital Forensics and Incident Response (DFIR).
 
